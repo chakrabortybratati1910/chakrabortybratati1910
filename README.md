@@ -40,8 +40,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=chakrabortybratati1910&show_icons=true&theme=tokyonight" alt="Bratati's GitHub stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chakrabortybratati1910&layout=compact&theme=tokyonight" alt="Most used languages" />
-</p>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=chakrabortybratati1910&show_icons=true&bg_color=2B1424&border_color=FF69B4&title_color=FFB6D9&text_color=FFEAF4&icon_color=FF85C2" alt="GitHub Stats" />
 
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chakrabortybratati1910&layout=compact&bg_color=2B1424&border_color=FF69B4&title_color=FFB6D9&text_color=FFEAF4" alt="Top Languages" />
+</p>
 <p align="center">🌸 Keep learning, keep testing, keep growing! 🌸</p>
