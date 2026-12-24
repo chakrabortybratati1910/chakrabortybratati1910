@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" role="img" aria-labelledby="title desc">
+<title id="title">Cat-ear coder</title><desc id="desc">A smiling girl with cat ears and glasses sits behind a laptop in a lavender workspace.</desc>
+<defs>
+  <linearGradient id="bg" x2="0.9" y2="1"><stop stop-color="#fcf9ff"/><stop offset="1" stop-color="#e9dffb"/></linearGradient>
+  <linearGradient id="hoodie" x2="0.5" y2="1"><stop stop-color="#af8bdc"/><stop offset="1" stop-color="#7750ad"/></linearGradient>
+  <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#39304f"/><stop offset="1" stop-color="#1b152b"/></linearGradient>
+  <linearGradient id="laptop" x2="1" y2="1"><stop stop-color="#fdfcff"/><stop offset="1" stop-color="#d6c7eb"/></linearGradient>
+</defs>
+<rect width="800" height="560" rx="34" fill="url(#bg)"/>
+<circle cx="405" cy="265" r="227" fill="#dfd0f7" opacity=".66"/>
+<path d="M102 192l24-23m-24 23l24 22m60-48l-24 53m60-27l-24-23m24 23l-24 22" fill="none" stroke="#9a75cf" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M642 118v24m-12-12h24M684 256v22m-11-11h22M117 327v18m-9-9h18" stroke="#c597dc" stroke-width="5" stroke-linecap="round"/>
+<rect x="558" y="178" width="132" height="75" rx="15" fill="#fff" opacity=".85"/>
+<path d="M579 201h52m-52 15h89m-89 15h36" stroke="#a58ad3" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="405" cy="507" rx="325" ry="23" fill="#bba4d4" opacity=".45"/>
+<!-- hair and ears -->
+<path d="M284 177L270 81Q268 66 284 72L357 115Q397 104 440 115L509 70Q525 60 526 78L520 177Z" fill="#3b304e" stroke="#31273e" stroke-width="7" stroke-linejoin="round"/>
+<path d="M289 94l45 30-37 29zM504 93l-43 32 36 28z" fill="#f1a9c9"/>
+<path d="M264 243c0-92 51-137 137-137s137 53 137 140l17 140c8 50-44 72-86 50l-141 2c-46 23-89 0-85-48z" fill="url(#hair)" stroke="#30263f" stroke-width="7"/>
+<path d="M281 213Q266 147 309 129M518 214q8-56-30-78" fill="none" stroke="#69557d" stroke-width="8" stroke-linecap="round"/>
+<!-- body -->
+<path d="M267 456l11-69q12-42 58-57l39-11h47l43 11q44 15 57 57l12 69z" fill="url(#hoodie)" stroke="#533977" stroke-width="6" stroke-linejoin="round"/>
+<path d="M337 337q65 82 127 0l12 26q-20 43-74 54-55-12-77-54z" fill="#c6aceb" stroke="#8060aa" stroke-width="4"/>
+<path d="M375 295v39q24 26 49 0v-39" fill="#e6a280" stroke="#b87868" stroke-width="4"/>
+<!-- face -->
+<ellipse cx="302" cy="237" rx="18" ry="23" fill="#f3bda1" stroke="#b87868" stroke-width="4"/>
+<ellipse cx="500" cy="237" rx="18" ry="23" fill="#f3bda1" stroke="#b87868" stroke-width="4"/>
+<path d="M306 196q1-75 94-75t95 75v46c0 52-36 84-95 84s-94-34-94-84z" fill="#f7c5a9" stroke="#b87868" stroke-width="4"/>
+<path d="M289 219q-5-101 111-106 95-3 113 88l-19 13q-9-43-34-60-23 39-105 49l15-22q-34 19-65 38z" fill="url(#hair)"/>
+<path d="M314 201q35-9 61-34m40-43q42 5 65 29" fill="none" stroke="#6c577e" stroke-width="6" stroke-linecap="round"/>
+<!-- glasses -->
+<g stroke="#40324f" stroke-width="5" fill="#fff" fill-opacity=".12"><rect x="320" y="217" width="71" height="48" rx="20"/><rect x="409" y="217" width="71" height="48" rx="20"/><path d="M391 241q9-9 18 0m-89-3-13-5m173 5 13-5" fill="none" stroke-linecap="round"/></g>
+<ellipse cx="357" cy="241" rx="6" ry="9" fill="#33263c"/><ellipse cx="445" cy="241" rx="6" ry="9" fill="#33263c"/>
+<ellipse cx="337" cy="274" rx="13" ry="6" fill="#ed91a0" opacity=".65"/><ellipse cx="464" cy="274" rx="13" ry="6" fill="#ed91a0" opacity=".65"/>
+<path d="M391 280q10 11 20 0" fill="none" stroke="#9f5d60" stroke-width="4" stroke-linecap="round"/>
+<!-- desk and laptop -->
+<rect x="82" y="465" width="636" height="12" rx="6" fill="#59456f"/>
+<path d="M119 477h562v13H119z" fill="#a98ec4"/>
+<rect x="296" y="360" width="210" height="109" rx="12" fill="url(#laptop)" stroke="#59456f" stroke-width="6"/>
+<path d="M279 469h244q0 11-18 11H297q-18 0-18-11z" fill="#a592c4" stroke="#59456f" stroke-width="3"/>
+<!-- heart paw mark -->
+<g fill="#b08bd9"><ellipse cx="387" cy="398" rx="8" ry="10" transform="rotate(-25 387 398)"/><ellipse cx="400" cy="393" rx="8" ry="10"/><ellipse cx="414" cy="398" rx="8" ry="10" transform="rotate(25 414 398)"/><path d="M400 408c-10-12-27 7-17 15 6 5 13 0 17 0s11 5 17 0c10-8-7-27-17-15z"/></g>
+<!-- mug and plant -->
+<path d="M580 410h43v44q-21 16-43 0z" fill="#fff9ff" stroke="#8e71b7" stroke-width="4"/><path d="M623 418h9a10 10 0 0 1 0 20h-9" fill="none" stroke="#8e71b7" stroke-width="4"/><path d="M593 398q-8-10 2-18m12 18q-8-10 2-18" stroke="#bca9d0" stroke-width="3" stroke-linecap="round" fill="none"/>
+<rect x="152" y="430" width="53" height="32" rx="5" fill="#d8b4e5" stroke="#9671ad" stroke-width="4"/>
+<path d="M178 430q-26-27-15-44 20 1 18 27 3-28 26-36 11 20-29 53z" fill="#89bfa7" stroke="#659987" stroke-width="3"/>
+</svg>
