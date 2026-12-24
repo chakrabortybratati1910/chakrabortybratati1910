@@ -12,12 +12,16 @@
 - 👩‍💻 I'm interested in software testing and technology.
 - ☕ I work with Java and MySQL.
 - 🤖 I'm interested in Machine Learning.
+- ⚡ Improving my knowledge of Manual Testing and Automation Testing.
 - 🧪 I enjoy learning about software quality and testing.
 - 📌 Check out my [E-Learning project](https://github.com/chakrabortybratati1910/E-Learning).
 
 ### 🔗 Connect with Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chakrabortybratati1910)
+<a href="https://www.linkedin.com/in/bratati-chakraborty-99585721a" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
 <br clear="all" />
 
@@ -28,6 +32,9 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Machine%20Learning-7B68A6?style=for-the-badge" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Manual%20Testing-6A5ACD?style=for-the-badge&logo=checkmarx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Automation%20Testing-00A86B?style=for-the-badge&logo=selenium&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
 </p>
 
 ### 📊 GitHub Stats
