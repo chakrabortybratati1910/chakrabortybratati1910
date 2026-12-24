@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=chakrabortybratati1910&label=Profile%20views&color=ba8bd9&style=flat" alt="Profile views" />
 </p>
 
-<img align="right" src="https://raw.githubusercontent.com/chakrabortybratati1910/chakrabortybratati1910/main/cat-girl-cup-loop.gif" width="360" alt="Animated cat-eared girl coding while her cat mug tips over and resets" />
+<img align="right" src="https://raw.githubusercontent.com/chakrabortybratati1910/chakrabortybratati1910/main/Kawaii Cat Café Mug Mishap Loop.gif" width="360" alt="Animated cat-eared girl coding while her cat mug tips over and resets" />
 
 ### 🌷 About Me
 
